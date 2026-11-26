@@ -1,0 +1,10 @@
+{
+    "tadWidth": 2,
+    "userTabs": false,
+    "semi":true,
+    "singleQuote":false,
+    "tralingComma":"all",
+    "bracketSpacing":true,
+    "arrowParens":"always"
+
+}

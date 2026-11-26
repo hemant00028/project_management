@@ -1,0 +1,21 @@
+{
+  "name": "projetmanagement",
+  "version": "1.0.0",
+  "description": "a prject management application",
+  "keywords": [
+    "course",
+    "backend",
+    "API",
+    "creation"
+  ],
+  "license": "ISC",
+  "author": "hemant pawar",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node index.js"
+  },
+  "devDependencies": {
+    "prettier": "3.10.1"
+  }
+}
